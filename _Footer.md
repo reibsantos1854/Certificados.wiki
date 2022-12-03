@@ -1,1 +1,2 @@
 # [Computação em Nuvem | AWS Discovery Day](https://drive.google.com/file/d/1o9ci-V0A1V0FyB_6UzbHO5WUSsGZ6G0k/view)
+## [Fundamentos do Metodo Kanban](https://certificados.nutror.com/download/417698a3dd543fbc71be46704fce2a48ebd19c19/9909408/1/fundamentos-do-metodo-kanban.pdf)
